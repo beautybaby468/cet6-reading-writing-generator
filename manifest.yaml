@@ -1,0 +1,35 @@
+name: cet6-reading-writing-generator
+version: 2.0.0
+description: >-
+  Generate a complete CET-6 mock paper (cloze, skimming, two careful-reading
+  passages, translation, writing) driven by today's or yesterday's real hot
+  news, with all answers collected at the very end of the rendered paper.
+entrypoint: scripts/run.py
+runtime:
+  python: ">=3.9"
+  dependencies: []
+  notes: "Standard library only. No pip install required."
+environment:
+  CET6_LLM_PROVIDER: "openai"
+  CET6_LLM_BASE_URL: "https://api.openai.com/v1"
+  CET6_LLM_API_KEY: ""
+  CET6_LLM_MODEL: "gpt-4o-mini"
+  CET6_LLM_TIMEOUT: 120
+  CET6_MAX_RETRIES: 3
+  CET6_DB_PATH: "<skill-root>/data/exams.db"
+  CET6_NEWS_DAYS: 1
+  CET6_NEWS_MAX: 8
+metadata:
+  category: education
+  tags:
+    - CET-6
+    - English
+    - exam
+    - reading
+    - writing
+  outputs:
+    - exam.json
+    - paper.md
+  contracts:
+    answer_placement: "answer_key only; renderer emits answers at the very end"
+    news_window: "today or yesterday"

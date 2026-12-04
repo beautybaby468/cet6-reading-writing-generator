@@ -1,0 +1,421 @@
+{
+  "meta": {
+    "paper_title": "2026 年 11 月 26 日六级阅读写作模拟卷（热点版）",
+    "task_type": "full_paper",
+    "topic": "人工智能伦理与隐私、绿色交通、科技与文化传承",
+    "topic_source": "hot_news",
+    "hot_topics": [
+      {
+        "title": "FCC signs off on SpaceX plan to put up to 1 million data center satellites into space",
+        "summary": "The FCC authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Starmind initiative to build data centers in space.",
+        "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+        "date": "2026-11-25"
+      },
+      {
+        "title": "Now Google's Familiar Faces AI feature works on Walmart's smart home camera too",
+        "summary": "Google's familiar face detection feature comes to budget smart home cameras, allowing them to recognise people around the house.",
+        "url": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
+        "date": "2026-11-25"
+      },
+      {
+        "title": "比亚迪折叠智舱及DMS发布，方程豹钛9正式上市",
+        "summary": "BYD released its folding smart cockpit and driver monitoring system, highlighting the rapid growth of intelligent and new-energy vehicles in China.",
+        "url": "https://www.chinanews.com.cn/",
+        "date": "2026-11-26"
+      }
+    ],
+    "generated_at": "2026-11-26T09:51:16+08:00",
+    "attempt": 1
+  },
+  "word_bank": {
+    "passage": "Generative artificial intelligence has moved from research laboratories into ordinary classrooms, and the shift is forcing educators to rethink what learning means. Earlier tools could only retrieve information; newer systems can draft essays, solve problems and converse in natural language. This capability excites some teachers and alarms others.\n\nSupporters see a powerful ally. AI can {{1}} explanations to a student's level, offering extra drills to those who struggle and harder tasks to the gifted. It can also {{2}} routine grading, giving teachers more time for discussion. Used well, the technology may {{3}} the gap between motivated learners and those who lack private tutoring.\n\nCritics, however, warn of dependence. A fluent answer is not necessarily a correct one, and students who {{4}} their reading to a chatbot may never notice confident errors. Such shortcuts can {{5}} the habit of independent reasoning, which no grade can measure. There is also the risk that automated feedback, however smooth, may {{6}} genuine misunderstanding rather than reveal it.\n\nA balanced response is therefore essential. Universities should teach students to treat AI as an {{7}} rather than an oracle, and to {{8}} every claim it makes. Policies must also address fairness, since unequal access to paid tools could {{9}} existing advantages.\n\nUltimately the question is not whether AI belongs in education, but who controls it. If students learn to question the machine, technology can sharpen rather than {{10}} their curiosity. If they simply accept its answers, the same tools may quietly erode their capacity to think.",
+    "word_count": 240,
+    "options": [
+      "automates",
+      "diminish",
+      "explicit",
+      "gradual",
+      "instrument",
+      "narrow",
+      "obscure",
+      "obsolete",
+      "outsource",
+      "polished",
+      "restrict",
+      "tailor",
+      "verify",
+      "undermine",
+      "widen"
+    ]
+  },
+  "skimming": {
+    "passage_title": "Rethinking Green Transport",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For decades, urban transport was designed around the private car. Wide roads and ample parking shaped the layout of cities, while buses and bicycles were treated as secondary concerns. That model is now being questioned, because congestion, air pollution and the sheer amount of space devoted to vehicles have made car-centred planning increasingly hard to justify.",
+        "main_idea": "以私家车为中心的城市交通模式正受到质疑。"
+      },
+      {
+        "label": "B",
+        "text": "The most visible change is the rapid spread of electric vehicles. Government subsidies, falling battery prices and stricter emission rules have pushed sales upward in many countries. Yet an electric car is only as clean as the electricity that charges it, so the environmental benefit depends heavily on how a nation generates its power.",
+        "main_idea": "电动车迅速普及，但清洁程度取决于电力来源。"
+      },
+      {
+        "label": "C",
+        "text": "Beyond technology, behaviour matters just as much. Cities that have built protected cycle lanes and reliable bus networks often see substantial shifts in how people travel. Such changes rarely happen overnight; they require sustained investment and, crucially, a willingness to make streets pleasant for pedestrians rather than merely efficient for drivers.",
+        "main_idea": "完善慢行与公交系统能改变出行方式。"
+      },
+      {
+        "label": "D",
+        "text": "Charging infrastructure remains a stubborn bottleneck. Drivers in dense apartment blocks cannot easily install home chargers, and rural areas often lack fast stations along major routes. Planners who ignore this gap risk promoting electric cars that owners find inconvenient to use, which would slow adoption rather than accelerate it.",
+        "main_idea": "充电设施不足是推广电动车的瓶颈。"
+      },
+      {
+        "label": "E",
+        "text": "The production side carries its own burdens. Mining lithium and cobalt can damage local ecosystems and raise ethical questions about labour conditions. Recycling old batteries is therefore not a minor technical detail but a central part of any credible green strategy, one that regulators are only beginning to address seriously.",
+        "main_idea": "电池矿产开采带来生态与伦理问题，回收至关重要。"
+      },
+      {
+        "label": "F",
+        "text": "Public policy has been a decisive force. Subsidies, tax breaks and low-emission zones have nudged both manufacturers and consumers toward cleaner options. However, badly designed incentives can distort markets, rewarding vehicles that are only marginally better than older models while doing little to reduce overall traffic.",
+        "main_idea": "政策激励推动绿色转型，但设计不当会扭曲市场。"
+      },
+      {
+        "label": "G",
+        "text": "Innovation is also arriving from unexpected directions. Battery-swapping stations, vehicle-to-grid systems and smart charging software allow cars to interact with the electricity network rather than simply draw from it. These ideas are still small in scale, yet they hint at a future in transport where the boundary between vehicle and infrastructure becomes blurred.",
+        "main_idea": "电池交换、车网互动等创新正在兴起。"
+      },
+      {
+        "label": "H",
+        "text": "Developing countries face a different set of choices. Many skip the stage of mass car ownership altogether, leapfrogging directly to electric buses and motorbikes. This path can avoid locking in fossil-fuel infrastructure, but it also demands capital and technical capacity that not every municipality possesses.",
+        "main_idea": "发展中国家或可跨越燃油车阶段，但受资金技术限制。"
+      },
+      {
+        "label": "I",
+        "text": "The social dimension is often overlooked. A green transport policy that raises fares or removes parking without providing alternatives can hurt low-income residents most. Analysts therefore argue that environmental measures should be judged not only by emissions reduced but also by who bears the costs and who gains the benefits.",
+        "main_idea": "绿色交通政策须关注公平，避免伤害低收入群体。"
+      },
+      {
+        "label": "J",
+        "text": "Ultimately, no single measure will transform transport. Cleaner vehicles, better public services and smarter urban design must advance together, supported by honest accounting of their full costs. The lesson from recent decades is that technology alone rarely delivers change; it is the combination of infrastructure, policy and everyday choices that determines whether a city moves sustainably.",
+        "main_idea": "绿色交通需要技术、政策与个人选择协同推进。"
+      }
+    ],
+    "statements": [
+      {
+        "id": 1,
+        "text": "A city's environmental policy may unfairly burden poorer residents if no alternatives are offered."
+      },
+      {
+        "id": 2,
+        "text": "Electric cars depend for their real benefits on the way electricity is produced."
+      },
+      {
+        "id": 3,
+        "text": "New ideas such as swapping batteries are beginning to reshape the link between cars and the power grid."
+      },
+      {
+        "id": 4,
+        "text": "Without adequate charging points, electric vehicles may prove inconvenient rather than attractive."
+      },
+      {
+        "id": 5,
+        "text": "The ethics of sourcing battery materials deserves as much attention as the technology itself."
+      },
+      {
+        "id": 6,
+        "text": "Some nations may avoid a car-dependent phase by adopting electric public transport early."
+      },
+      {
+        "id": 7,
+        "text": "Constructing cycle lanes and reliable buses can gradually change commuting habits."
+      },
+      {
+        "id": 8,
+        "text": "A combination of measures, rather than any single invention, decides whether cities travel sustainably."
+      },
+      {
+        "id": 9,
+        "text": "Car-centred urban planning is increasingly criticised for wasting space and polluting air."
+      },
+      {
+        "id": 10,
+        "text": "Tax incentives can be counterproductive when they favour only slightly cleaner vehicles."
+      }
+    ]
+  },
+  "careful_reading": [
+    {
+      "passage_title": "AI in the Classroom: Promise and Caution",
+      "passage": "In the space of a few years, artificial intelligence has moved from a laboratory curiosity into a daily companion for millions of students. Chatbots can now summarise a chapter, suggest an essay structure and explain a difficult concept in plain language. This convenience is genuine, and it is precisely why the technology demands a more careful response than simple enthusiasm or blanket prohibition.\n\nThe strongest argument in favour of AI in education is personalisation. A human teacher, however dedicated, cannot instantly adjust an explanation to thirty different levels of understanding. An intelligent system can. It can offer extra practice to a struggling learner and harder problems to a gifted one, while giving immediate feedback at any hour. For students who lack access to private tutoring, such support may partly level a playing field that has long favoured the wealthy.\n\nYet the same features that make AI helpful also make it dangerous. A fluent answer is not necessarily a correct one, and students are notoriously poor at detecting confident errors. When a machine produces a polished paragraph in seconds, the temptation to submit it as one's own is considerable. More subtle is the erosion of effort: reasoning through a difficult passage is uncomfortable, and repeated reliance on automated summaries can quietly remove the struggle through which understanding is built.\n\nThere is also a fairness question that institutions have been slow to confront. Paid tools offer noticeably better performance than free versions, so students who can afford a subscription gain an advantage that has little to do with merit. If universities ignore this gap, they risk presenting technology as a universal aid while quietly rewarding those already better equipped.\n\nA sensible policy therefore has two sides. Students should be taught to treat AI as an instrument to be questioned, not an authority to be obeyed: every claim checked, every suggestion compared with the source. At the same time, assessment should be redesigned to reward original argument, process and reflection rather than smooth prose alone. Used this way, AI can extend curiosity rather than replace it. Used carelessly, it may produce a generation fluent in phrasing but uncertain in thought.",
+      "word_count": 357,
+      "questions": [
+        {
+          "id": 1,
+          "type": "main_idea",
+          "stem": "What is the central argument of the passage?",
+          "options": {
+            "A": "AI should be banned from classrooms because it encourages cheating.",
+            "B": "AI offers real educational benefits but requires critical use and fair access.",
+            "C": "Personalised learning has replaced the role of the human teacher entirely.",
+            "D": "Wealthy students are the only ones who can benefit from new technology."
+          }
+        },
+        {
+          "id": 2,
+          "type": "detail",
+          "stem": "According to the passage, what is the main advantage of AI over a human teacher?",
+          "options": {
+            "A": "It can produce perfectly accurate answers every time.",
+            "B": "It is cheaper than any form of private tutoring.",
+            "C": "It can adjust explanations instantly to different levels of understanding.",
+            "D": "It removes the need for students to read original sources."
+          }
+        },
+        {
+          "id": 3,
+          "type": "detail",
+          "stem": "What concern does the author raise about paid AI tools?",
+          "options": {
+            "A": "They are too difficult for most students to operate.",
+            "B": "They give subscribers an advantage unrelated to merit.",
+            "C": "They produce less fluent writing than free versions.",
+            "D": "They have been removed from most universities."
+          }
+        },
+        {
+          "id": 4,
+          "type": "inference",
+          "stem": "What can be inferred about the author's view of 'struggle' in learning?",
+          "options": {
+            "A": "It is a waste of time that technology should eliminate.",
+            "B": "It is unpleasant but necessary for building understanding.",
+            "C": "It only affects students who lack private tutoring.",
+            "D": "It has been proved irrelevant to academic success."
+          }
+        },
+        {
+          "id": 5,
+          "type": "vocab",
+          "stem": "The word 'erosion' in Paragraph 3 is closest in meaning to",
+          "options": {
+            "A": "gradual weakening",
+            "B": "rapid growth",
+            "C": "careful measurement",
+            "D": "complete recovery"
+          }
+        }
+      ]
+    },
+    {
+      "passage_title": "The Face Your Camera Knows",
+      "passage": "When a technology can recognise your face, the question of privacy stops being abstract. Familiar-face detection, once a novelty in premium cameras, is now appearing in inexpensive household devices. A retailer's budget camera can learn the faces of everyone in a room and label them in an app. The company promises convenience: the system will tell you who is at the door without requiring a subscription. What it does not emphasise is that a map of your household's daily movements is being assembled in the process.\n\nThe attractions are easy to understand. Parents want to know which child has arrived home; small business owners want to distinguish regular customers from strangers. Facial recognition can do both without badges or passwords. Advocates argue that the data stay on the device and that users can delete them at any moment. In principle, such safeguards make the technology less intrusive than a cloud-based service that records everything centrally.\n\nSceptics reply that the safeguards are weaker than they look. A camera that identifies a familiar face must first store a mathematical description of it, and that description can be as identifying as a photograph. If the device is stolen, hacked or simply sold second-hand, the data may travel with it. Moreover, consent is awkward in a household: guests and relatives rarely read the settings on someone else's doorbell, yet their faces may be enrolled automatically.\n\nThe wider commercial picture is more troubling still. A patent filed by one technology giant describes a service that would generate personalised video streams using everything a company knows about a viewer. Entertainment tailored to individual tastes sounds harmless until one asks what information feeds the algorithm and who is allowed to see the resulting profile. When a platform both watches its audience and sells advertising against what it learns, the incentive to infer more is structural rather than accidental.\n\nRegulators have so far responded unevenly. Some regions demand explicit consent before biometric data are collected; others rely on voluntary industry guidelines. The gap matters because a device made for one market can often be imported into another with weaker rules. For ordinary users, the practical advice is uncomplicated: check what a camera actually stores, disable features you never use, and remember that convenience is rarely free.",
+      "word_count": 378,
+      "questions": [
+        {
+          "id": 1,
+          "type": "main_idea",
+          "stem": "What is the passage mainly about?",
+          "options": {
+            "A": "How to choose a cheap smart home camera.",
+            "B": "The convenience of facial recognition in modern households.",
+            "C": "The privacy costs hidden in everyday face-recognition devices.",
+            "D": "Why patents prevent innovation in the entertainment industry."
+          }
+        },
+        {
+          "id": 2,
+          "type": "detail",
+          "stem": "What does the author say the retailer's budget camera does NOT emphasise?",
+          "options": {
+            "A": "That its price is lower than premium models.",
+            "B": "That a record of household movements is being built.",
+            "C": "That users must pay a monthly subscription.",
+            "D": "That it can be installed without professional help."
+          }
+        },
+        {
+          "id": 3,
+          "type": "detail",
+          "stem": "Why does the author consider consent awkward in a household?",
+          "options": {
+            "A": "Because family members refuse to use new technology.",
+            "B": "Because the law forbids storing any facial data at home.",
+            "C": "Because guests may be enrolled without reading the settings.",
+            "D": "Because cameras cannot distinguish relatives from strangers."
+          }
+        },
+        {
+          "id": 4,
+          "type": "inference",
+          "stem": "What is implied about personalized video streams?",
+          "options": {
+            "A": "They are harmless because viewers choose what to watch.",
+            "B": "They may deepen a platform's profile of its audience.",
+            "C": "They will replace all traditional forms of entertainment.",
+            "D": "They are banned in most countries today."
+          }
+        },
+        {
+          "id": 5,
+          "type": "vocab",
+          "stem": "The word 'intrusive' in Paragraph 2 is closest in meaning to",
+          "options": {
+            "A": "unwilling to be noticed",
+            "B": "invading personal privacy",
+            "C": "extremely expensive",
+            "D": "technically unreliable"
+          }
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "direction": "Directions: Translate the following paragraph into English.",
+    "chinese": "数字技术正在为传统文化保护开辟新的途径。如今，许多博物馆利用三维扫描和虚拟现实，把珍贵的文物变成可以在线欣赏的数字藏品。古老的书法和绘画因此走出展厅，走进千家万户。与此同时，年轻人通过短视频了解非遗技艺，让传统在现代生活中焕发活力。专家指出，技术只是工具，真正的传承在于人们是否理解并珍视文化背后的价值。"
+  },
+  "writing": {
+    "direction": "Directions: For this part, you are allowed 30 minutes to write an essay on the topic 'Should we trust artificial intelligence with important decisions?' You should write at least 150 words but no more than 200 words.",
+    "prediction_source": "新东方四六级网/新东方在线（王江涛）、新航道 2026 年 12 月六级写译预测方向：AI 与科技（人机协作）；检索日期 2026-11-26；来源 https://cet4-6.xdf.cn/202611/15513836.html 与 https://cet4-6.xdf.cn/202611/15513815.html"
+  },
+  "answer_key": {
+    "word_bank": [
+      "L",
+      "A",
+      "F",
+      "I",
+      "N",
+      "G",
+      "E",
+      "M",
+      "O",
+      "B"
+    ],
+    "word_bank_notes": [
+      "空1 tailor explanations to a student's level：按学生水平量身调整，L。",
+      "空2 automates routine grading：自动化批改，A。",
+      "空3 narrow the gap：缩小差距，F。",
+      "空4 outsource their reading to a chatbot：把阅读外包给聊天机器人，I。",
+      "空5 undermine the habit of independent reasoning：削弱独立思考习惯，N。",
+      "空6 obscure genuine misunderstanding rather than reveal it：掩盖而非揭示误解，G。",
+      "空7 treat AI as an instrument rather than an oracle：视作工具而非神谕，E。",
+      "空8 verify every claim it makes：核实其每一项说法，M。",
+      "空9 widen existing advantages：扩大既有优势，与 fairness 呼应，O。",
+      "空10 sharpen rather than diminish their curiosity：增强而非削弱好奇心，B。"
+    ],
+    "skimming": [
+      "I",
+      "B",
+      "G",
+      "D",
+      "E",
+      "H",
+      "C",
+      "J",
+      "A",
+      "F"
+    ],
+    "skimming_notes": [
+      "对应 I 段：绿色政策若缺乏替代方案会伤害低收入群体。",
+      "对应 B 段：电动车的环境效益取决于发电方式。",
+      "对应 G 段：电池交换与车网互动模糊了车辆与基础设施的界限。",
+      "对应 D 段：充电设施不足使电动车使用不便。",
+      "对应 E 段：电池材料的开采涉及生态与伦理问题。",
+      "对应 H 段：部分国家直接采用电动公交，跨越燃油车阶段。",
+      "对应 C 段：自行车道与可靠公交逐步改变出行习惯。",
+      "对应 J 段：技术、政策与日常选择共同决定可持续交通。",
+      "对应 A 段：以车为中心的城市规划因占地与污染受质疑。",
+      "对应 F 段：设计不当的税收优惠奖励改进有限的车型。"
+    ],
+    "careful_reading": [
+      [
+        {
+          "id": 1,
+          "answer": "B",
+          "explanation": "B 概括全文：文章既肯定 AI 的个性化优势，又强调批判使用与公平问题。A 正反混淆，作者反对全面禁止；C 以偏概全，文中并未说教师被取代；D 偷换概念，文中说的是付费工具带来优势，而非只有富人受益。",
+          "evidence": "A sensible policy therefore has two sides."
+        },
+        {
+          "id": 2,
+          "answer": "C",
+          "explanation": "C 对应原文『cannot instantly adjust an explanation to thirty different levels of understanding. An intelligent system can』。A 无中生有，文中明确说 AI 答案未必正确；B 无中生有，未比较价格；D 正反混淆，作者要求核对原文。",
+          "evidence": "A human teacher, however dedicated, cannot instantly adjust an explanation to thirty different levels of understanding. An intelligent system can."
+        },
+        {
+          "id": 3,
+          "answer": "B",
+          "explanation": "B 对应『students who can afford a subscription gain an advantage that has little to do with merit』。A 与原文『noticeably better performance』矛盾；C 正反混淆；D 无中生有。",
+          "evidence": "Paid tools offer noticeably better performance than free versions, so students who can afford a subscription gain an advantage that has little to do with merit."
+        },
+        {
+          "id": 4,
+          "answer": "B",
+          "explanation": "B 来自『reasoning through a difficult passage is uncomfortable... remove the struggle through which understanding is built』，可推断作者认为思考的挣扎虽不适却不可少。A 与作者立场相反；C 张冠李戴；D 无中生有。",
+          "evidence": "reasoning through a difficult passage is uncomfortable, and repeated reliance on automated summaries can quietly remove the struggle through which understanding is built"
+        },
+        {
+          "id": 5,
+          "answer": "A",
+          "explanation": "A 正确：erosion 本义为侵蚀，文中指努力习惯被逐渐削弱，与 gradual weakening 同义。B 词义相反；C、D 均不合语境。",
+          "evidence": "More subtle is the erosion of effort"
+        }
+      ],
+      [
+        {
+          "id": 1,
+          "answer": "C",
+          "explanation": "C 概括全文：文章围绕人脸识别设备背后的隐私代价展开。A 无中生有，不是选购指南；B 以偏概全，只讲了一面；D 张冠李戴，专利只是例证之一。",
+          "evidence": "When a technology can recognise your face, the question of privacy stops being abstract."
+        },
+        {
+          "id": 2,
+          "answer": "B",
+          "explanation": "B 对应『What it does not emphasise is that a map of your household's daily movements is being assembled』。A 文中已明说价格低；C 与原文『without requiring a subscription』相反；D 无中生有。",
+          "evidence": "What it does not emphasise is that a map of your household's daily movements is being assembled in the process."
+        },
+        {
+          "id": 3,
+          "answer": "C",
+          "explanation": "C 对应『guests and relatives rarely read the settings... yet their faces may be enrolled automatically』。A、B 无中生有；D 与原文能识别熟悉面孔矛盾。",
+          "evidence": "guests and relatives rarely read the settings on someone else's doorbell, yet their faces may be enrolled automatically"
+        },
+        {
+          "id": 4,
+          "answer": "B",
+          "explanation": "B 可由『who is allowed to see the resulting profile』及平台既观察观众又售卖广告的‘结构性激励’推出。A 与作者质疑语气相反；C 夸大；D 无中生有。",
+          "evidence": "When a platform both watches its audience and sells advertising against what it learns, the incentive to infer more is structural rather than accidental."
+        },
+        {
+          "id": 5,
+          "answer": "B",
+          "explanation": "B 正确：intrusive 指令人不适地侵入，与 invading personal privacy 同义；文中比较的是与云端服务相比的侵入程度。其余不合语境。",
+          "evidence": "such safeguards make the technology less intrusive than a cloud-based service"
+        }
+      ]
+    ],
+    "translation_reference": "Digital technology is opening new paths for the preservation of traditional culture. Today, many museums use three-dimensional scanning and virtual reality to turn precious artefacts into digital collections that can be appreciated online. Ancient calligraphy and painting have thus left the exhibition hall and entered ordinary homes. Meanwhile, young people learn about intangible cultural heritage through short videos, giving traditions renewed vitality in modern life. Experts note that technology is merely a tool; what truly matters is whether people understand and cherish the values behind the culture.",
+    "writing_reference": "As artificial intelligence increasingly participates in hiring, lending and even medical diagnosis, a pressing question arises: should important decisions be left to machines? In my view, AI may inform such choices, but it should never make them alone.\n\nAdmittedly, algorithms bring clear advantages. They process far more data than any human, and they do not tire or succumb to momentary moods. A well-designed system can flag a risky loan or suggest a treatment that an exhausted doctor might overlook. These benefits are real and should not be dismissed.\n\nNevertheless, delegation carries dangers. A model learns from past data, which may encode old biases; when it rejects a candidate, the reason can be opaque even to its designers. More fundamentally, responsibility cannot be assigned to software. If a decision harms someone, a human must be able to explain and answer for it.\n\nTherefore, the wisest arrangement is human judgement supported by machine analysis. AI should widen the range of evidence we consider, while people retain the authority to question, soften or overrule its recommendations. Progress is valuable only when accountability remains human.",
+    "translation_key_expressions": [
+      "数字技术 digital technology",
+      "传统文化 traditional culture",
+      "三维扫描 three-dimensional scanning",
+      "虚拟现实 virtual reality",
+      "文物 artefacts",
+      "非遗 intangible cultural heritage",
+      "传承 inheritance"
+    ],
+    "writing_word_count": 181,
+    "writing_highlights": [
+      "让步—转折：Admittedly ... Nevertheless ... Therefore ...",
+      "高级表达：succumb to momentary moods, opaque, accountability remains human",
+      "抽象名词与被动：delegation carries dangers / responsibility cannot be assigned"
+    ]
+  },
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "warnings": [],
+    "checked_at": "2026-11-26T02:06:14.674687+00:00"
+  }
+}

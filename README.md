@@ -35,13 +35,14 @@ cet6-reading-writing-generator/
 - Python 3.9+，**仅标准库**，无需 `pip install`
 - 真实生成需要一个 OpenAI 兼容的 LLM 接口；没有 API Key 时用 `mock`  provider 跑离线演示
 
-## 快速开始
+## 上传workbuddy
 
-在本目录根执行：
+将项目下载成.zip，上传到 WorkBuddy：
+1.打开 WorkBuddy 客户端。
+2.左侧边栏进入 专家·技能·连接器 → 技能 页签。
+3.点击右上角 添加技能 → 上传技能。
+4.拖拽或选择 刚下好的cet6-reading-writing-generator.zip文件。
 
-```bash
-PY="C:/Users/LENOVO/.workbuddy/binaries/python/versions/3.13.12/python.exe"
-```
 
 ### 1. 离线演示（无需 API Key）
 

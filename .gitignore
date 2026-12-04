@@ -1,0 +1,35 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime data — generated papers and SQLite DB must never be committed
+data/
+*.db
+*.sqlite3
+*.sqlite
+
+# Generated output
+output/
+paper.md
+exam.json
+exam_validated.json
+demo_summary.json
+
+# Local secrets and environment overrides
+.env
+.env.*
+
+# Editors and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
